@@ -14,6 +14,8 @@ model = on_openvino("classification")          # or "regression"; the graphics c
 model(x_context=..., y_context=..., x_query=..., num_estimators=4)
 ```
 
+The same on Hugging Face: [tellivar/Kumo-Tabular-small-OpenVINO](https://huggingface.co/tellivar/Kumo-Tabular-small-OpenVINO).
+
 It stands in the place of `sdm.models.KumoTabular(size="small")`: NVIDIA's package still prepares the table, only the network is another one. Any number of rows and columns goes through the same graph.
 
 ## What we measured
