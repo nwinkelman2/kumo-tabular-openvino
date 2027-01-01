@@ -1,0 +1,6 @@
+Kumo Tabular on OpenVINO
+Copyright 2026 Tellivar
+
+graphs/ is made from the weights of nvidia/Kumo-Tabular, Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES, OpenMDW License 1.1 (LICENSE-WEIGHTS).
+make_graphs.py replaces one function of NVIDIA's structured-data-models (Apache License 2.0) while it runs; their package is not contained here.
+NVIDIA is a trademark of NVIDIA Corporation. This is not a product of NVIDIA.
